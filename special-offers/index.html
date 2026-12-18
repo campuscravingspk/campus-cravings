@@ -5,11 +5,14 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Student Deals &amp; Food Combos | Campus Cravings</title>
   <meta name="description" content="Enjoy affordable student discounts, delicious food combos and special offers at Campus Cravings.">
+  <link rel="icon" href="../images/logo.jpg">
   <link rel="stylesheet" href="../style.css">
 </head>
 <body>
   <header>
-    <a href="../index.html" class="logo">Campus Cravings</a>
+    <a href="../index.html" class="logo">
+      <img src="../images/logo.jpg" alt="Campus Cravings logo">Campus Cravings
+    </a>
     <nav>
       <a href="../index.html">Home</a>
       <a href="../menu/index.html">Menu</a>
@@ -24,13 +27,32 @@
     <h1>Special Deals Just for You!</h1>
     <p>Save Rs. 50 on every combo and get 10% off individual items with a valid student ID.</p>
 
-    <h2>Combo Deals</h2>
-    <table>
-      <tr><th>Combo</th><th>Usual Price</th><th>Deal Price</th><th>You Save</th></tr>
-      <tr><td>Burger + Cold Drink</td><td>Rs. 400</td><td>Rs. 350</td><td>Rs. 50</td></tr>
-      <tr><td>Loaded Fries + Cold Drink</td><td>Rs. 450</td><td>Rs. 400</td><td>Rs. 50</td></tr>
-      <tr><td>Sandwich + Cold Drink</td><td>Rs. 350</td><td>Rs. 300</td><td>Rs. 50</td></tr>
-    </table>
+    <div class="menu-grid">
+      <div class="menu-item">
+        <img src="../images/burger.jpg" alt="Fresh beef burger with cheese">
+        <div class="menu-item-content">
+          <h2>Burger + Cold Drink Combo</h2>
+          <p>Usual Price: Rs. 400</p>
+          <p class="price">Deal Price: Rs. 350 — You Save Rs. 50!</p>
+        </div>
+      </div>
+      <div class="menu-item">
+        <img src="../images/fries.jpg" alt="Crispy golden french fries">
+        <div class="menu-item-content">
+          <h2>Loaded Fries + Cold Drink Combo</h2>
+          <p>Usual Price: Rs. 450</p>
+          <p class="price">Deal Price: Rs. 400 — You Save Rs. 50!</p>
+        </div>
+      </div>
+      <div class="menu-item">
+        <img src="../images/sandwich.jpg" alt="Fresh chicken sandwich">
+        <div class="menu-item-content">
+          <h2>Sandwich + Cold Drink Combo</h2>
+          <p>Usual Price: Rs. 350</p>
+          <p class="price">Deal Price: Rs. 300 — You Save Rs. 50!</p>
+        </div>
+      </div>
+    </div>
 
     <h2>Student Discount</h2>
     <p>Show a valid student ID and get 10% off individual food items and drinks. Discount does not apply to combo deals.</p>
